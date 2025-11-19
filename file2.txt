@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 [master e909eae] Add another line
  Committer: Malacas <malacassb@students.nu-fairview.edu.ph>
 Your name and email address were configured automatically based
@@ -13,3 +14,7 @@ After doing this, you may fix the identity used for this commit with:
     git commit --amend --reset-author
 
  1 file changed, 1 insertion(+), 1 deletion(-)
+=======
+"munmunmun sahur"
+"Another line for demo" 
+>>>>>>> 0594ca573cc2790f1c4e6ff5a67b0ddf183fc8c8
